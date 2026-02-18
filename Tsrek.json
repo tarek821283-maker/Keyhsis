@@ -1,0 +1,31 @@
+{
+  "licenses": [
+    {
+      "key": "1122",
+      "device_id": "9e947ac4-0204-448a-ae11-16273c39d0f3",
+      "expiry_date": "2025-12-20",
+      "active": true,
+      "status": "active",
+      "created_date": "2026-02-20",
+      "max_devices": 1261
+    },
+    {
+      "key": "0099",
+      "device_id": "b0f4640d-4dc6-4cdd-a543-cc2a0577f33a", 
+      "expiry_date": "2026-02-30",
+      "active": true,
+      "status": "active",
+      "created_date": "2024-02-30",
+      "max_devices": 1379
+    },
+    {
+      "key": "5566",
+      "device_id": "",
+      "expiry_date": "2026-03-10",
+      "active": false,
+      "status": "inactive",
+      "created_date": "2026-03-10",
+      "max_devices": 1960
+    }
+  ]
+}
